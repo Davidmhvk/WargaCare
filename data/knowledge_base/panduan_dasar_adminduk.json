@@ -1,0 +1,149 @@
+[
+  {
+    "topic_category": "KTP Baru (e-KTP)",
+    "service_key": "ktp_baru",
+    "title": "Panduan Resmi Pembuatan KTP Elektronik (e-KTP) Pemula / Baru",
+    "source_domain": "dukcapil.kemendagri.go.id",
+    "url": "https://dukcapil.kemendagri.go.id/",
+    "syarat": [
+      "Berusia minimal 17 tahun, atau sudah/pernah menikah.",
+      "Fotokopi Kartu Keluarga (KK) terbaru yang sudah mencantumkan NIK pemohon.",
+      "Dokumen pendukung tambahan bila diperlukan (misal Akta Kelahiran / ijazah untuk verifikasi ejaan nama).",
+      "Catatan: Berdasarkan Perpres No. 96 Tahun 2018 dan Permendagri terkait, pengurusan e-KTP di Dukcapil tidak lagi mewajibkan surat pengantar RT/RW jika data sudah terdaftar di KK."
+    ],
+    "alur": [
+      "Siapkan fotokopi Kartu Keluarga (KK) dan pastikan NIK sudah terdaftar.",
+      "Datang langsung ke kantor Dinas Dukcapil kabupaten/kota, kantor kecamatan, atau Mal Pelayanan Publik (MPP) setempat (atau daftar antrean online jika daerah menyediakan aplikasi Dukcapil).",
+      "Ambil nomor antrean layanan perekaman KTP-el.",
+      "Petugas melakukan verifikasi data kependudukan berdasarkan KK.",
+      "Lakukan perekaman biometrik: foto wajah, sidik jari, tanda tangan digital, dan pemindaian iris mata.",
+      "Terima resi/tanda bukti perekaman dan tunggu proses pencetakan blanko KTP-el (umumnya 1–14 hari kerja tergantung ketersediaan blanko).",
+      "Ambil KTP-el fisik dengan membawa resi dan aktivasi Identitas Kependudukan Digital (IKD) bila berkenan."
+    ],
+    "estimasi_waktu": "Perekaman sekitar 15–30 menit; pencetakan 1–14 hari kerja (bisa lebih cepat di MPP/Dukcapil).",
+    "biaya": "GRATIS (Rp 0) — seluruh layanan administrasi kependudukan bebas biaya.",
+    "tips": [
+      "Pastikan ejaan nama dan tanggal lahir di KK sudah sesuai dengan ijazah atau akta kelahiran sebelum perekaman.",
+      "Gunakan pakaian rapi berkerah saat datang untuk foto e-KTP."
+    ]
+  },
+  {
+    "topic_category": "Kartu Keluarga (KK)",
+    "service_key": "kartu_keluarga",
+    "title": "Panduan Persyaratan Membuat & Memperbarui Kartu Keluarga (KK)",
+    "source_domain": "indonesia.go.id",
+    "url": "https://indonesia.go.id/",
+    "syarat": [
+      "Formulir permohonan Kartu Keluarga (F-1.02) yang disediakan Dukcapil / layanan online.",
+      "Untuk KK Baru (pasangan baru menikah): Fotokopi Buku Nikah / Kutipan Akta Perkawinan, serta KK asli orang tua kedua pihak (untuk pecah KK).",
+      "Untuk Penambahan Anggota Keluarga (kelahiran): KK asli, Surat Keterangan Lahir dari RS/bidan/puskesmas, dan Buku Nikah orang tua.",
+      "Untuk Perubahan Data (pendidikan, pekerjaan, alamat): KK asli dan dokumen pendukung resmi (ijazah, SK kerja, atau SKPWNI).",
+      "Untuk KK Hilang/Rusak: Surat keterangan hilang dari kepolisian (jika hilang) atau KK yang rusak, serta KTP-el pemohon."
+    ],
+    "alur": [
+      "Lengkapi dokumen persyaratan sesuai jenis permohonan (KK baru, pisah KK, tambah anggota, atau ubah data).",
+      "Ajukan permohonan melalui aplikasi/website resmi Dukcapil daerah atau datang langsung ke kantor Dukcapil / kecamatan.",
+      "Isi formulir F-1.02 (dan F-1.06 jika ada perubahan elemen data).",
+      "Petugas memverifikasi berkas dan memperbarui data di Sistem Informasi Administrasi Kependudukan (SIAK).",
+      "KK baru diterbitkan dalam format digital bertanda tangan elektronik (TTE/QR Code) dan dapat dicetak mandiri menggunakan kertas HVS A4 80 gram."
+    ],
+    "estimasi_waktu": "1–3 hari kerja sejak berkas dinyatakan lengkap.",
+    "biaya": "GRATIS (Rp 0).",
+    "tips": [
+      "KK modern menggunakan QR Code dan kertas HVS putih A4 80 gram (bukan blanko security biru lagi) dan sah secara hukum."
+    ]
+  },
+  {
+    "topic_category": "Akta Kelahiran",
+    "service_key": "akta_kelahiran",
+    "title": "Cara Mengurus Akta Kelahiran Anak di Dukcapil",
+    "source_domain": "indonesia.go.id",
+    "url": "https://indonesia.go.id/",
+    "syarat": [
+      "Surat Keterangan Lahir dari dokter, bidan, rumah sakit, atau penolong kelahiran (asli/fotokopi legalisir).",
+      "Fotokopi Buku Nikah / Kutipan Akta Perkawinan orang tua (atau SPTJM kebenaran sebagai pasangan suami istri jika belum memiliki buku nikah).",
+      "Kartu Keluarga (KK) dan KTP-el kedua orang tua.",
+      "Formulir permohonan pencatatan kelahiran (F-2.01) dari Dukcapil.",
+      "Catatan: Sejak aturan terbaru Dukcapil, fotokopi KTP dua orang saksi tidak wajib dibawa fisik jika data saksi sudah terverifikasi di formulir, namun nama dan NIK saksi tetap dicantumkan."
+    ],
+    "alur": [
+      "Siapkan seluruh dokumen persyaratan (Surat Keterangan Lahir, Buku Nikah, KK, dan KTP orang tua).",
+      "Daftarkan permohonan melalui portal layanan online Dukcapil kabupaten/kota atau datang ke loket Dukcapil / MPP.",
+      "Isi formulir F-2.01 dengan data bayi, orang tua, dan dua orang saksi.",
+      "Petugas memverifikasi berkas dan memasukkan data kelahiran ke SIAK (sekaligus menerbitkan NIK untuk bayi dan memperbarui KK).",
+      "Terima Kutipan Akta Kelahiran dalam bentuk file PDF bertanda tangan elektronik (QR Code) atau cetak fisik di kertas HVS A4 80 gram."
+    ],
+    "estimasi_waktu": "1–5 hari kerja (banyak daerah menyediakan layanan sehari jadi / paket 3-in-1: Akta Kelahiran + KK baru + KIA).",
+    "biaya": "GRATIS (Rp 0), termasuk pengurusan yang terlambat sekalipun (tidak ada denda administrasi nasional untuk keterlambatan pelaporan kelahiran sesuai UU Adminduk terbaru; cek kebijakan pemda masing-masing)."
+  },
+  {
+    "topic_category": "Pindah Domisili",
+    "service_key": "pindah_domisili",
+    "title": "Prosedur Pindah Domisili (Dalam & Antar Kabupaten/Kota / SKPWNI)",
+    "source_domain": "dukcapil.kemendagri.go.id",
+    "url": "https://dukcapil.kemendagri.go.id/",
+    "syarat": [
+      "Kartu Keluarga (KK) asli daerah asal.",
+      "KTP-el asli pemohon (dan anggota keluarga yang ikut pindah).",
+      "Formulir pendaftaran perpindahan penduduk (F-1.03).",
+      "Alamat tujuan pindah yang lengkap dan jelas (RT/RW, kelurahan/desa, kecamatan, kabupaten/kota, provinsi).",
+      "Catatan: Untuk pindah antar kabupaten/kota atau antar provinsi, pemohon wajib mengurus Surat Keterangan Pindah Warga Negara Indonesia (SKPWNI) dari Dukcapil daerah asal terlebih dahulu (tidak perlu surat pengantar RT/RW sesuai Perpres 96/2018)."
+    ],
+    "alur": [
+      "Pindah dalam 1 kabupaten/kota: Datang ke Dukcapil/kecamatan atau ajukan online dengan membawa KK, KTP-el, dan isi formulir F-1.03 untuk langsung diterbitkan KK & KTP alamat baru.",
+      "Pindah antar kabupaten/kota atau provinsi: Ajukan permohonan pindah di Dukcapil daerah asal (online atau tatap muka) untuk mendapatkan SKPWNI.",
+      "Setelah SKPWNI terbit, lapor ke Dukcapil daerah tujuan (bawa SKPWNI, KK, dan KTP-el asli).",
+      "Dukcapil daerah tujuan menerbitkan KK baru dan KTP-el baru dengan alamat domisili terbaru."
+    ],
+    "estimasi_waktu": "1–5 hari kerja untuk penerbitan SKPWNI dan pembaruan KK/KTP di daerah tujuan.",
+    "biaya": "GRATIS (Rp 0).",
+    "tips": [
+      "Jika menumpang di KK kerabat pada alamat tujuan, siapkan persetujuan pemilik/kepala keluarga tujuan."
+    ]
+  },
+  {
+    "topic_category": "KTP Hilang / Rusak",
+    "service_key": "ktp_hilang_rusak",
+    "title": "Cara Mengurus KTP Elektronik Hilang atau Rusak",
+    "source_domain": "kompas.com",
+    "url": "https://www.kompas.com/",
+    "syarat": [
+      "Untuk KTP Hilang: Surat Keterangan Kehilangan dari kantor Kepolisian (Polsek/Polres) setempat, fotokopi Kartu Keluarga (KK), dan dokumen identitas pendukung bila ada.",
+      "Untuk KTP Rusak (patah, terkelupas, chip rusak, foto buram): Fisik KTP-el yang rusak dan fotokopi Kartu Keluarga (KK) terbaru — TIDAK perlu surat kehilangan dari polisi.",
+      "Untuk perubahan data (misal ganti status/alamat/foto): KTP-el lama, KK baru yang sudah diperbarui, dan dokumen pendukung perubahan."
+    ],
+    "alur": [
+      "Jika KTP hilang: Buat surat keterangan kehilangan terlebih dahulu di Polsek/Polres terdekat (gratis).",
+      "Jika KTP rusak: Langsung siapkan fisik KTP rusak dan fotokopi KK.",
+      "Datang ke kantor Dukcapil, kecamatan, atau Mal Pelayanan Publik (MPP) sesuai domisili (atau gunakan layanan online Dukcapil daerah).",
+      "Serahkan berkas ke petugas loket pencetakan ulang KTP-el.",
+      "Petugas memverifikasi data di SIAK (tidak perlu rekam biometrik ulang kecuali data rusak atau ingin ganti foto pada kondisi tertentu).",
+      "Tunggu proses pencetakan ulang dan ambil KTP-el baru."
+    ],
+    "estimasi_waktu": "Bisa selesai di hari yang sama (15 menit–1 hari kerja) jika blanko tersedia.",
+    "biaya": "GRATIS (Rp 0)."
+  },
+  {
+    "topic_category": "IKD & Layanan Digital",
+    "service_key": "ikd_digital",
+    "title": "Aktivasi Identitas Kependudukan Digital (IKD) di Smartphone",
+    "source_domain": "dukcapil.kemendagri.go.id",
+    "url": "https://dukcapil.kemendagri.go.id/",
+    "syarat": [
+      "Sudah memiliki KTP-el fisik atau pernah melakukan perekaman biometrik e-KTP.",
+      "Smartphone Android atau iOS dengan kamera dan koneksi internet.",
+      "Nomor ponsel aktif dan alamat email aktif.",
+      "Datang ke petugas Dukcapil / kecamatan / MPP untuk melakukan pemindaian QR Code aktivasi."
+    ],
+    "alur": [
+      "Unduh aplikasi resmi 'Identitas Kependudukan Digital' (oleh Ditjen Dukcapil Kemendagri) di Play Store atau App Store.",
+      "Buka aplikasi, masukkan NIK, alamat email aktif, dan nomor HP aktif.",
+      "Lakukan swafoto (selfie) verifikasi wajah sesuai instruksi di layar.",
+      "Datang ke petugas Dukcapil/kecamatan/MPP untuk memindai QR Code aktivasi IKD.",
+      "Buka tautan aktivasi yang dikirim ke email, masukkan kode aktivasi dan PIN 6 digit baru.",
+      "IKD aktif dan menampilkan KTP digital, KK digital, serta dokumen kependudukan lain."
+    ],
+    "estimasi_waktu": "5–10 menit saat bertemu petugas verifikasi.",
+    "biaya": "GRATIS (Rp 0)."
+  }
+]

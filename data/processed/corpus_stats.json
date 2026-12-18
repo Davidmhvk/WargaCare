@@ -1,0 +1,36 @@
+{
+  "scraped_at": "2026-12-18T01:19:00.872542+00:00",
+  "total_articles": 54,
+  "total_chunks": 479,
+  "unique_domains": 20,
+  "topic_distribution": {
+    "KTP Baru (e-KTP)": 5,
+    "Pindah Domisili": 8,
+    "KTP Hilang / Rusak": 12,
+    "Akta Kelahiran": 9,
+    "Kartu Keluarga (KK)": 9,
+    "IKD & Layanan Digital": 11
+  },
+  "domain_distribution": {
+    "news.detik.com": 9,
+    "suara.com": 9,
+    "kapanlagi.com": 8,
+    "beritasatu.com": 5,
+    "detik.com": 4,
+    "kompas.com": 3,
+    "journalarta.com": 2,
+    "pikiran-rakyat.com": 2,
+    "finance.detik.com": 1,
+    "antaranews.com": 1,
+    "newsmaker.tribunnews.com": 1,
+    "liputan6.com": 1,
+    "news.okezone.com": 1,
+    "economy.okezone.com": 1,
+    "bloombergtechnoz.com": 1,
+    "genz.id": 1,
+    "radarbanyuwangi.jawapos.com": 1,
+    "radarbojonegoro.jawapos.com": 1,
+    "radarpati.jawapos.com": 1,
+    "metropekalongan.jawapos.com": 1
+  }
+}
